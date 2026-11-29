@@ -514,8 +514,8 @@ dependencies = [
 
 [[package]]
 name = "registry-proto"
-version = "0.1.1"
-source = "git+https://github.com/veydanproject/Veydan-Common?tag=v0.1.1#4560b035f743fd6c02202f14b35fa574da104e2f"
+version = "0.1.2"
+source = "git+https://github.com/veydanproject/Veydan-Common?tag=v0.1.2#dae0e78a15d7f828032df6fe57fc8c6287c823fa"
 dependencies = [
  "ring",
  "rustls",
@@ -912,13 +912,13 @@ checksum = "ba73ea9cf16a25df0c8caa16c51acb937d5712a8429db78a3ee29d5dcacd3a65"
 
 [[package]]
 name = "veydan-denied"
-version = "0.1.1"
-source = "git+https://github.com/veydanproject/Veydan-Common?tag=v0.1.1#4560b035f743fd6c02202f14b35fa574da104e2f"
+version = "0.1.2"
+source = "git+https://github.com/veydanproject/Veydan-Common?tag=v0.1.2#dae0e78a15d7f828032df6fe57fc8c6287c823fa"
 
 [[package]]
 name = "veydan-node"
-version = "0.1.1"
-source = "git+https://github.com/veydanproject/Veydan-Common?tag=v0.1.1#4560b035f743fd6c02202f14b35fa574da104e2f"
+version = "0.1.2"
+source = "git+https://github.com/veydanproject/Veydan-Common?tag=v0.1.2#dae0e78a15d7f828032df6fe57fc8c6287c823fa"
 dependencies = [
  "bytes",
  "h2",
@@ -934,7 +934,7 @@ dependencies = [
 
 [[package]]
 name = "vlink"
-version = "0.4.1"
+version = "0.4.2"
 dependencies = [
  "anyhow",
  "bytes",
@@ -956,7 +956,7 @@ dependencies = [
 
 [[package]]
 name = "vlink-client"
-version = "0.4.1"
+version = "0.4.2"
 dependencies = [
  "bytes",
  "h2",
@@ -970,7 +970,7 @@ dependencies = [
 
 [[package]]
 name = "vlink-proto"
-version = "0.4.1"
+version = "0.4.2"
 dependencies = [
  "bytes",
  "h2",

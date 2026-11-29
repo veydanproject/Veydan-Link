@@ -16,18 +16,18 @@ resolver = "2"
 members = ["crates/vlink-proto", "crates/vlink-client", "crates/vlink"]
 
 [workspace.package]
-version = "0.4.1"
+version = "0.4.2"
 edition = "2021"
 rust-version = "1.99"
 publish = false
 authors = ["Veydan Project"]
-# PolyForm Perimeter 1.0.1, as the whole project: LICENSE is a copy of the
+# AGPL-3.0-only, as the whole project: LICENSE is a copy of the
 # monorepo's, here because this folder becomes the root of a repository.
 license-file = "LICENSE"
 
 [workspace.dependencies]
-veydan-node = { git = "https://github.com/veydanproject/Veydan-Common", tag = "v0.1.1" }
-registry-proto = { git = "https://github.com/veydanproject/Veydan-Common", tag = "v0.1.1" }
+veydan-node = { git = "https://github.com/veydanproject/Veydan-Common", tag = "v0.1.2" }
+registry-proto = { git = "https://github.com/veydanproject/Veydan-Common", tag = "v0.1.2" }
 vlink-proto = { path = "crates/vlink-proto" }
 vlink-client = { path = "crates/vlink-client" }
 

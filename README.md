@@ -293,12 +293,14 @@ source, build it, and run exactly what you built.
 
 ## Licence
 
-VLink is under the PolyForm Perimeter License 1.0.1, the licence of every
-part of Veydan: [LICENSE](LICENSE) is the text that counts, and
+VLink is free and open-source software under the GNU Affero General Public
+License, version 3 (`AGPL-3.0-only`), the licence of every part of Veydan:
+[LICENSE](LICENSE) is the text that counts, [NOTICE.md](NOTICE.md) holds the
+copyright, the additional terms and the commercial licence, and
 [LICENSE-SUMMARY.md](LICENSE-SUMMARY.md) says it in short. In plain words:
 you may run a bridge, for yourself or for anyone, and read, build, change
-and share this source, as long as you do not use it to offer a product that
-competes with it. Whoever you pass the bridge on to gets the licence with
+and share this source; whoever runs a changed version for other people over
+a network gives them its source under the same licence. Whoever you pass the bridge on to gets the licence with
 it: the image carries it as `/LICENSE`, and each release has it next to the
 binaries. The crates the bridge is built from are listed with their
 licences in [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md), which goes

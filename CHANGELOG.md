@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.2 (2026-11-28): the licence is the AGPL, built on Veydan Common 0.1.2
+
+- VLink is free and open-source software under the GNU Affero General
+  Public License, version 3 (`AGPL-3.0-only`), like every part of Veydan:
+  `LICENSE` is the text, `NOTICE.md` holds the copyright, the additional
+  terms (the name and the logos stay with Veydan Project) and the commercial
+  licence, `LICENSE-SUMMARY.md` says it in short. The versions before this
+  one stay under the PolyForm Perimeter License 1.0.1.
+- The crates of Veydan Common are those of 0.1.2, the same code under the
+  same licence; nothing of VLink itself changed, a 0.4.1 and a 0.4.2 node
+  read each other as before.
+
 ## 0.4.1 (2026-11-07): built on Veydan Common 0.1.1
 
 - The crates of Veydan Common are those of 0.1.1 (`registry-proto` checks
