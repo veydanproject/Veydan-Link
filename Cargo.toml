@@ -16,7 +16,7 @@ resolver = "2"
 members = ["crates/vlink-proto", "crates/vlink-client", "crates/vlink"]
 
 [workspace.package]
-version = "0.4.2"
+version = "0.4.3"
 edition = "2021"
 rust-version = "1.99"
 publish = false
@@ -26,8 +26,8 @@ authors = ["Veydan Project"]
 license-file = "LICENSE"
 
 [workspace.dependencies]
-veydan-node = { git = "https://github.com/veydanproject/Veydan-Common", tag = "v0.1.2" }
-registry-proto = { git = "https://github.com/veydanproject/Veydan-Common", tag = "v0.1.2" }
+veydan-node = { git = "https://github.com/veydanproject/Veydan-Common", tag = "v0.1.3" }
+registry-proto = { git = "https://github.com/veydanproject/Veydan-Common", tag = "v0.1.3" }
 vlink-proto = { path = "crates/vlink-proto" }
 vlink-client = { path = "crates/vlink-client" }
 

@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.4.3 (2026-12-05): built on Veydan Common 0.1.3, a post-quantum key exchange
+
+- The TLS of the bridge (clients, probes and hubs), of the hub's call to a
+  bridge and of the client library agrees on the hybrid post-quantum key
+  exchange `X25519MLKEM768` with an end that offers it first (a client,
+  hub or bridge of this version, a browser of today); an end of an older
+  version gets X25519 as before, in one round trip. A 0.4.2 and a 0.4.3
+  node read each other as before.
+- The HTTPS client of the bridge and the probe offers the hybrid first
+  too.
+- The binaries build `aws-lc-sys` (a C library) from now on, for the
+  hybrid only: the static musl build needs nothing new (zig compiles it).
+
 ## 0.4.2 (2026-11-28): the licence is the AGPL, built on Veydan Common 0.1.2
 
 - VLink is free and open-source software under the GNU Affero General
